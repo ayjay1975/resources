@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Marko;Scott;;;
+FN:Scott Marko
+ORG:UC San Diego;Supply Chain Services
+TITLE:Operations Manager\, Supply Chain Services
+TEL;TYPE=WORK,VOICE:+18585345345
+TEL;TYPE=CELL,VOICE:+12014505105
+EMAIL;TYPE=WORK:smarko@ucsd.edu
+ADR;TYPE=WORK:;Room 100 (Logistics Hub);7835 Trade St;;;;
+NOTE:Mail code 0046
+URL:https://www.linkedin.com/in/scott-marko-46a523a/
+END:VCARD
